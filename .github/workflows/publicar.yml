@@ -12,6 +12,7 @@ on:
         default: true
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: publicar
   cancel-in-progress: false
@@ -29,3 +30,9 @@ jobs:
           python3 publicar.py ${{ inputs.testar && '--testar' || '' }}
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      # O cron do GitHub falha ou atrasa; o robô liga o temporizador que o chama de novo.
+      - name: Ligar o temporizador
+        if: ${{ always() && !inputs.testar }}
+        run: gh workflow run relogio.yml --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
