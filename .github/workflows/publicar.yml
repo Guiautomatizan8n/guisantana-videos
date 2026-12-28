@@ -1,0 +1,31 @@
+name: Publicar no Instagram
+on:
+  schedule:
+    # 06h às 22h59 de Brasília; o robô espera a hora exata de cada post
+    - cron: "13,33,53 9-23 * * *"
+    - cron: "13,33,53 0-1 * * *"
+  workflow_dispatch:
+    inputs:
+      testar:
+        description: Só testar o acesso, sem publicar
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          git config user.name "robo-guisantana"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          python3 publicar.py ${{ inputs.testar && '--testar' || '' }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
