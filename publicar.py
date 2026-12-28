@@ -100,7 +100,11 @@ def salvar(estado, msg):
 def criar_container(uid, item):
     p = {"video_url": link_direto(item["video"]), "is_ai_generated": True}
     if item["tipo"] == "REEL":
-        p.update(media_type="REELS", caption=item["legenda"], share_to_feed=True, thumb_offset=5000)
+        p.update(media_type="REELS", caption=item["legenda"], share_to_feed=True)
+        if item.get("capa"):
+            p["cover_url"] = link_direto(item["capa"])
+        else:
+            p["thumb_offset"] = item.get("capa_ms", 5000)
     else:
         p.update(media_type="STORIES")
     return api("POST", f"{uid}/media", **p)["id"]
