@@ -10,6 +10,9 @@ import urllib.request
 if not os.environ.get("IG_TOKEN"):
     print("::warning::IG_TOKEN ainda não configurado; nada a renovar.")
     sys.exit(0)
+if not os.environ["IG_TOKEN"].startswith("IG"):
+    print("Token de login da Meta: não usa esta renovação. Confira a validade no painel do app.")
+    sys.exit(0)
 if not os.environ.get("GH_TOKEN"):
     sys.exit("::error::Falta o secret PAT_SECRETS; sem ele o token do Instagram vence em 60 dias.")
 q = urllib.parse.urlencode({"grant_type": "ig_refresh_token", "access_token": os.environ["IG_TOKEN"]})

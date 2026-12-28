@@ -17,7 +17,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-API = "https://graph.instagram.com/v27.0"
+IG_ID = "17841469420585817"            # número da conta @guisantana.ia
 PERFIL = "guisantana.ia"               # trava: nunca publica em outra conta
 BRT = timezone(timedelta(hours=-3))
 ESPERA_MAX = timedelta(minutes=45)     # aguarda itens que vencem dentro desse prazo
@@ -30,9 +30,15 @@ class ErroAPI(Exception):
     pass
 
 
+def base():
+    """Token "IG..." usa graph.instagram.com; os demais (login da Meta, "EAA...") usam graph.facebook.com."""
+    host = "instagram" if os.environ["IG_TOKEN"].startswith("IG") else "facebook"
+    return f"https://graph.{host}.com/v27.0"
+
+
 def api(metodo, caminho, **params):
     dados = json.dumps(params).encode() if metodo == "POST" else None
-    url = f"{API}/{caminho}"
+    url = f"{base()}/{caminho}"
     if metodo == "GET" and params:
         url += "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, data=dados, method=metodo, headers={
@@ -47,10 +53,10 @@ def api(metodo, caminho, **params):
 
 
 def conta():
-    eu = api("GET", "me", fields="user_id,username")
+    eu = api("GET", IG_ID, fields="username")
     if eu.get("username") != PERFIL:
         sys.exit(f"ERRO: o token é de @{eu.get('username')}, não de @{PERFIL}. Nada foi publicado.")
-    return eu["user_id"]
+    return IG_ID
 
 
 def link_direto(url):
