@@ -61,5 +61,10 @@
   "status": "publicado",
   "media_id": "18178263229476403",
   "em": "2026-12-28T15:26:31-03:00"
+ },
+ "2026-12-23_13h_sono_story2": {
+  "tentativas": 1,
+  "container": "17965225479314020",
+  "status": "publicando"
  }
 }
