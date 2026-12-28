@@ -23,6 +23,8 @@
  "serie_01": {
   "tentativas": 1,
   "container": "17965205334314020",
-  "status": "publicando"
+  "status": "publicado",
+  "media_id": "17963654322274497",
+  "em": "2026-12-28T12:00:50-03:00"
  }
 }
