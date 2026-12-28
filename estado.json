@@ -96,5 +96,10 @@
   "status": "publicado",
   "media_id": "17996483736108608",
   "em": "2026-12-28T18:45:45-03:00"
+ },
+ "2026-12-23_21h_rendicao_ia": {
+  "tentativas": 1,
+  "container": "17965248882314020",
+  "status": "publicando"
  }
 }
