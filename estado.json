@@ -131,5 +131,10 @@
   "status": "publicado",
   "media_id": "18102122252447838",
   "em": "2026-12-28T22:05:44-03:00"
+ },
+ "2026-12-29_07h_sol": {
+  "tentativas": 1,
+  "container": "17965295265314020",
+  "status": "publicando"
  }
 }
