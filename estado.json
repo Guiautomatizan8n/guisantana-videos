@@ -268,6 +268,8 @@
  "2026-12-23_09h_bike_eletrica": {
   "tentativas": 1,
   "container": "17965375248314020",
-  "status": "publicando"
+  "status": "publicado",
+  "media_id": "17919092097591673",
+  "em": "2026-12-29T20:21:03-03:00"
  }
 }
