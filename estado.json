@@ -422,6 +422,8 @@
  "serie_16": {
   "tentativas": 1,
   "container": "17965502841314020",
-  "status": "publicando"
+  "status": "publicado",
+  "media_id": "18037961759858186",
+  "em": "2026-12-30T18:40:45-03:00"
  }
 }
