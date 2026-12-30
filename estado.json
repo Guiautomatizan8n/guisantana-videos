@@ -387,6 +387,8 @@
  "serie_15": {
   "tentativas": 1,
   "container": "17965482312314020",
-  "status": "publicando"
+  "status": "publicado",
+  "media_id": "17923088547519173",
+  "em": "2026-12-30T15:20:49-03:00"
  }
 }
