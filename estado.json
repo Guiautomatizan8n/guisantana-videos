@@ -313,5 +313,10 @@
   "status": "publicado",
   "media_id": "18208215892381055",
   "em": "2026-12-30T07:05:42-03:00"
+ },
+ "2026-12-29_09h_braco_sozinho_story2": {
+  "tentativas": 1,
+  "container": "17965426923314020",
+  "status": "publicando"
  }
 }
