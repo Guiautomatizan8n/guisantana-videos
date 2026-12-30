@@ -446,5 +446,10 @@
   "status": "publicado",
   "media_id": "18029119973719858",
   "em": "2026-12-30T20:25:45-03:00"
+ },
+ "2026-12-29_19h_conversa_dificil_story2": {
+  "tentativas": 1,
+  "container": "17965508613314020",
+  "status": "publicando"
  }
 }
