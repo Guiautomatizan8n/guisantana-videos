@@ -506,6 +506,8 @@
  "serie_19": {
   "tentativas": 1,
   "container": "17965598868314020",
-  "status": "publicando"
+  "status": "publicado",
+  "media_id": "18385989661240119",
+  "em": "2026-12-31T10:21:03-03:00"
  }
 }
