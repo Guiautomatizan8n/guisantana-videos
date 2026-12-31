@@ -495,5 +495,10 @@
   "status": "publicado",
   "media_id": "18359624389249849",
   "em": "2026-12-31T08:45:45-03:00"
+ },
+ "2026-12-23_19h_irisina_story2": {
+  "tentativas": 1,
+  "container": "17965585023314020",
+  "status": "publicando"
  }
 }
