@@ -600,5 +600,10 @@
   "status": "publicado",
   "media_id": "17960646795037303",
   "em": "2026-12-31T18:47:42-03:00"
+ },
+ "serie_23": {
+  "tentativas": 1,
+  "container": "17965681899314020",
+  "status": "publicando"
  }
 }
