@@ -555,6 +555,8 @@
  "serie_21": {
   "tentativas": 1,
   "container": "17965646976314020",
-  "status": "publicando"
+  "status": "publicado",
+  "media_id": "18111803501200928",
+  "em": "2026-12-31T15:21:00-03:00"
  }
 }
