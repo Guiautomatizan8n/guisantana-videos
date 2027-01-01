@@ -642,5 +642,10 @@
   "status": "publicado",
   "media_id": "18395069311227610",
   "em": "2027-01-01T07:05:43-03:00"
+ },
+ "2026-12-22_21h_crencas_story2": {
+  "tentativas": 1,
+  "container": "17965765890314020",
+  "status": "publicando"
  }
 }
