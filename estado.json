@@ -653,6 +653,8 @@
  "serie_25": {
   "tentativas": 1,
   "container": "17965774716314020",
-  "status": "publicando"
+  "status": "publicado",
+  "media_id": "18204711484389307",
+  "em": "2027-01-01T08:40:46-03:00"
  }
 }
