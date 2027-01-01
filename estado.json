@@ -754,5 +754,10 @@
   "status": "publicado",
   "media_id": "18114537377644966",
   "em": "2027-01-01T18:45:42-03:00"
+ },
+ "2026-12-29_21h_ar_condicionado": {
+  "tentativas": 1,
+  "container": "17965850448314020",
+  "status": "publicando"
  }
 }
