@@ -667,6 +667,8 @@
  "serie_26": {
   "tentativas": 1,
   "container": "17965785504314020",
-  "status": "publicando"
+  "status": "publicado",
+  "media_id": "18129863542723872",
+  "em": "2027-01-01T10:21:06-03:00"
  }
 }
