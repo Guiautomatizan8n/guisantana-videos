@@ -632,6 +632,8 @@
  "2026-12-22_21h_crencas": {
   "tentativas": 1,
   "container": "17965765122314020",
-  "status": "publicando"
+  "status": "publicado",
+  "media_id": "18115454837244679",
+  "em": "2027-01-01T07:01:02-03:00"
  }
 }
