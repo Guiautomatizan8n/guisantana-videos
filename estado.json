@@ -726,5 +726,10 @@
   "status": "publicado",
   "media_id": "18152167372596910",
   "em": "2027-01-01T15:26:29-03:00"
+ },
+ "serie_29": {
+  "tentativas": 1,
+  "container": "17965836429314020",
+  "status": "publicando"
  }
 }
