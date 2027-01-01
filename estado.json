@@ -691,5 +691,10 @@
   "status": "publicado",
   "media_id": "18186017302442366",
   "em": "2027-01-01T12:05:43-03:00"
+ },
+ "2026-12-23_17h_dor_lado_direito": {
+  "tentativas": 1,
+  "container": "17965810419314020",
+  "status": "publicando"
  }
 }
