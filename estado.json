@@ -730,6 +730,8 @@
  "serie_29": {
   "tentativas": 1,
   "container": "17965836429314020",
-  "status": "publicando"
+  "status": "publicado",
+  "media_id": "18107352980669318",
+  "em": "2027-01-01T17:00:45-03:00"
  }
 }
